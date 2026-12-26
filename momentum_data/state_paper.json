@@ -1719,6 +1719,11 @@
    1798294746790,
    855.02,
    49372.3
+  ],
+  [
+   1798311479267,
+   855.02,
+   49593.6
   ]
  ],
  "trades": [
@@ -1857,114 +1862,113 @@
  ],
  "signal": {
   "risk_on": false,
-  "btc": 49429.5,
-  "btc_sma": 68421.194,
+  "btc": 49352.8,
+  "btc_sma": 68360.822,
   "ranking": [
    [
     "ALGOUSDT",
-    40.82
-   ],
-   [
-    "LTCUSDT",
-    4.02
+    37.0
    ],
    [
     "AAVEUSDT",
-    3.91
+    1.0
    ],
    [
-    "VETUSDT",
-    -0.86
+    "LTCUSDT",
+    -3.5
    ],
    [
     "UNIUSDT",
-    -0.96
-   ],
-   [
-    "XLMUSDT",
-    -3.17
-   ],
-   [
-    "ETHUSDT",
-    -4.52
-   ],
-   [
-    "BCHUSDT",
-    -4.71
-   ],
-   [
-    "XTZUSDT",
-    -4.74
+    -3.66
    ],
    [
     "TRXUSDT",
-    -5.86
+    -5.19
+   ],
+   [
+    "ETHUSDT",
+    -6.93
+   ],
+   [
+    "XLMUSDT",
+    -8.25
+   ],
+   [
+    "VETUSDT",
+    -9.3
+   ],
+   [
+    "BCHUSDT",
+    -10.58
+   ],
+   [
+    "XTZUSDT",
+    -12.45
    ],
    [
     "DOGEUSDT",
-    -6.24
-   ],
-   [
-    "ADAUSDT",
-    -6.63
+    -12.92
    ],
    [
     "AVAXUSDT",
-    -7.02
+    -13.08
+   ],
+   [
+    "ADAUSDT",
+    -14.17
    ],
    [
     "LINKUSDT",
-    -9.21
-   ],
-   [
-    "SOLUSDT",
-    -9.94
+    -14.81
    ],
    [
     "XRPUSDT",
-    -10.23
-   ],
-   [
-    "DOTUSDT",
-    -10.95
-   ],
-   [
-    "ETCUSDT",
-    -11.45
-   ],
-   [
-    "FILUSDT",
-    -12.36
+    -14.97
    ],
    [
     "BNBUSDT",
-    -13.42
+    -15.32
+   ],
+   [
+    "SOLUSDT",
+    -15.52
+   ],
+   [
+    "ETCUSDT",
+    -17.19
+   ],
+   [
+    "DOTUSDT",
+    -18.5
    ],
    [
     "BTCUSDT",
-    -15.23
+    -18.55
    ],
    [
-    "NEARUSDT",
-    -19.07
+    "FILUSDT",
+    -18.83
    ],
    [
     "ATOMUSDT",
-    -21.66
+    -20.44
+   ],
+   [
+    "NEARUSDT",
+    -27.57
    ]
   ],
   "picks": [
    "ALGOUSDT",
-   "LTCUSDT",
    "AAVEUSDT"
   ],
-  "day_ts": 1798128000000
+  "day_ts": 1798214400000
  },
  "start": {
   "ts": 1790896949153,
   "equity": 1000.0,
   "btc": 84718.9
  },
- "last_day_ts": 1798128000000,
+ "last_day_ts": 1798214400000,
  "last_rebalance_ts": 1798041600000
 }
