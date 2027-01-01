@@ -1834,6 +1834,11 @@
    1798817068285,
    855.02,
    49049.6
+  ],
+  [
+   1798839941777,
+   855.02,
+   47604.8
   ]
  ],
  "trades": [
@@ -1972,112 +1977,114 @@
  ],
  "signal": {
   "risk_on": false,
-  "btc": 49621.9,
-  "btc_sma": 68003.5205,
+  "btc": 49073.6,
+  "btc_sma": 67924.893,
   "ranking": [
    [
     "ALGOUSDT",
-    36.24
-   ],
-   [
-    "TRXUSDT",
-    -1.16
-   ],
-   [
-    "UNIUSDT",
-    -2.18
+    38.97
    ],
    [
     "AAVEUSDT",
-    -3.68
+    0.08
+   ],
+   [
+    "UNIUSDT",
+    0.06
+   ],
+   [
+    "TRXUSDT",
+    -1.88
    ],
    [
     "ETHUSDT",
-    -5.26
+    -3.05
    ],
    [
     "LTCUSDT",
-    -6.99
-   ],
-   [
-    "BCHUSDT",
-    -15.48
-   ],
-   [
-    "FILUSDT",
-    -15.74
-   ],
-   [
-    "XLMUSDT",
-    -15.87
+    -6.09
    ],
    [
     "ADAUSDT",
-    -16.61
+    -12.35
+   ],
+   [
+    "XLMUSDT",
+    -12.45
    ],
    [
     "AVAXUSDT",
-    -16.86
-   ],
-   [
-    "XTZUSDT",
-    -17.05
-   ],
-   [
-    "BNBUSDT",
-    -17.41
-   ],
-   [
-    "VETUSDT",
-    -17.77
+    -12.82
    ],
    [
     "ETCUSDT",
-    -18.2
+    -13.79
    ],
    [
-    "SOLUSDT",
-    -18.45
-   ],
-   [
-    "LINKUSDT",
-    -18.61
-   ],
-   [
-    "BTCUSDT",
-    -18.65
-   ],
-   [
-    "ATOMUSDT",
-    -19.28
+    "XTZUSDT",
+    -14.05
    ],
    [
     "NEARUSDT",
-    -21.14
+    -14.08
    ],
    [
-    "DOGEUSDT",
-    -21.59
+    "BCHUSDT",
+    -14.13
    ],
    [
-    "XRPUSDT",
-    -22.2
+    "FILUSDT",
+    -15.66
+   ],
+   [
+    "LINKUSDT",
+    -16.06
+   ],
+   [
+    "SOLUSDT",
+    -16.14
+   ],
+   [
+    "VETUSDT",
+    -16.44
+   ],
+   [
+    "BNBUSDT",
+    -17.67
+   ],
+   [
+    "BTCUSDT",
+    -17.76
    ],
    [
     "DOTUSDT",
-    -22.57
+    -18.77
+   ],
+   [
+    "ATOMUSDT",
+    -19.05
+   ],
+   [
+    "XRPUSDT",
+    -20.08
+   ],
+   [
+    "DOGEUSDT",
+    -21.42
    ]
   ],
   "picks": [
-   "ALGOUSDT"
+   "ALGOUSDT",
+   "AAVEUSDT",
+   "UNIUSDT"
   ],
-  "day_ts": 1798646400000
+  "day_ts": 1798732800000
  },
  "start": {
   "ts": 1790896949153,
   "equity": 1000.0,
   "btc": 84718.9
  },
- "last_day_ts": 1798646400000,
+ "last_day_ts": 1798732800000,
  "last_rebalance_ts": 1798646400000
 }
